@@ -209,3 +209,19 @@ details p { padding-bottom: 1rem }
   .pict,.reminder .pict { width: 2.6rem; height: 2.6rem }
   .steps .more { margin-left: 3.35rem }
 }
+.terms h2 span { flex-shrink: 0 }
+@media (max-width: 970px) {
+  .foot nav { display: grid; grid-template-columns: auto auto; gap: .45rem 1.5rem }
+  .foot nav a { padding-block: .28rem }
+}
+@media print {
+  .skip,header,.sheet nav,footer,.copy .ico { display: none }
+  .wrap { width: 100% }
+  .mast,.sheet { display: block; padding-block: 1rem }
+  .copy,.copy p.note { font-size: 10.5pt; line-height: 1.55 }
+  .copy h2 { font-size: 14pt; margin-bottom: .6rem; break-after: avoid }
+  .copy section:not(:first-child) { margin-top: 1rem; padding-top: 1rem }
+  .copy .act { display: inline; background: transparent; padding: 0; box-shadow: none; color: var(--ink) }
+  .copy li, .copy p { break-inside: avoid }
+  details:not([open]) > p { display: block }
+}
